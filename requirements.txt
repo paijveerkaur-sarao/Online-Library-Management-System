@@ -1,0 +1,1 @@
+# Uses Python 3.x standard library (tkinter, sqlite3); no third-party pip packages required.
